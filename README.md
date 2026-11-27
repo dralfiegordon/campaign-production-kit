@@ -6,6 +6,8 @@ A reusable agent skill with an offline visual workspace. Bring together your aud
 
 ![Fictional campaign canvas](examples/canvas-preview.png)
 
+**See the workflow in practice:** [How I use it for a Black Friday campaign](examples/black-friday-workflow.md)—a one-page walkthrough of planning the campaign, making assets, and asking ChatGPT to keep the same HTML canvas up to date as the work develops.
+
 ## What makes it useful
 
 The plan and the work stay connected. Every asset has an audience, purpose, owner, proposed date, version and review state. Open a card to inspect the copy, evidence, triggers, exclusions and missing inputs. See how messages form a journey and whether the destination fulfils the campaign promise.
