@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Campaign production canvas</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#viewport">Skip to campaign</a>
+  <aside id="sidebar">
+    <div class="wordmark">studio<span>CAMPAIGN PRODUCTION KIT</span></div>
+    <p id="brand" class="project-label"></p>
+    <nav aria-label="Campaign sections" id="navigation"></nav>
+    <div class="sidefoot"><span class="live-dot"></span> A shared view of the work<p>Brief. Sequence. Creative. Delivery.</p><small>Local review canvas.<br>No live channels connected.</small></div>
+  </aside>
+  <main>
+    <header><div><p class="eyebrow" id="breadcrumb"></p><h1 id="campaign-title"></h1><p id="summary"></p></div><span class="status planning">Planning & review</span></header>
+    <div class="toolbar">
+      <button id="toggle-nav" aria-controls="sidebar" aria-expanded="true">Hide sidebar</button>
+      <div class="tabs" aria-label="Display mode"><button id="canvas-view" class="active" aria-pressed="true">Canvas</button><button id="list-view" aria-pressed="false">List view</button></div>
+      <label class="search"><span aria-hidden="true">⌕</span><input id="search" placeholder="Find an audience, message or asset…" aria-label="Search campaign"></label>
+      <select id="status-filter" aria-label="Filter by review status"><option value="all">All statuses</option><option value="draft">Draft</option><option value="in-review">In review</option><option value="approved">Approved</option><option value="blocked">Blocked</option></select>
+      <button id="fit-width">Fit width</button><button id="fit-all">Fit all</button>
+    </div>
+    <div id="viewport" tabindex="0" aria-label="Campaign canvas. Scroll or drag the background to pan."><div id="sizer"><div id="board"></div></div></div>
+    <footer><span id="result-count" role="status" aria-live="polite"></span><div class="export-controls"><button id="export-json">Campaign JSON ↓</button><button id="export-csv">Calendar CSV ↓</button></div><div class="zoom"><button id="zoom-out" aria-label="Zoom out">−</button><button id="zoom-reset" aria-label="Reset zoom to 100 percent">100%</button><button id="zoom-in" aria-label="Zoom in">+</button></div></footer>
+  </main>
+  <dialog id="reader" aria-labelledby="reader-title"><div class="dialog-heading"><div><p class="eyebrow" id="reader-label"></p><h2 id="reader-title"></h2></div><button id="close-dialog" aria-label="Close preview">×</button></div><div id="reader-body"></div></dialog>
+  <noscript>This canvas needs JavaScript to display its local campaign file. Read campaign.json or calendar.csv instead.</noscript>
+  <script src="campaign-data.js"></script><script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Campaign Production Kit"
+  short_description: "Plan campaigns in a polished visual production canvas"
+  default_prompt: "Use $campaign-production-kit to turn my brief and assets into a coordinated campaign plan and visual review canvas."

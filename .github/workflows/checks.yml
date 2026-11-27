@@ -1,0 +1,17 @@
+name: Validate kit
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test builder
+        run: python3 -m unittest discover -s tests -v
+      - name: Check canvas JavaScript
+        run: node --check assets/canvas/app.js
+      - name: Build fictional example
+        run: python3 scripts/build_canvas.py --campaign examples/campaign.json --out /tmp/campaign-demo

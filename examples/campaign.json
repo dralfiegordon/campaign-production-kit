@@ -1,0 +1,446 @@
+{
+  "version": 1,
+  "campaign": {
+    "name": "A calmer way to work",
+    "brand": "FIELDWORK / STUDIO",
+    "summary": "A considered launch for a new collection of everyday workspace essentials.",
+    "objective": "Introduce the collection and learn which everyday workspace need motivates interest.",
+    "action": "Explore the collection and join the product demonstration.",
+    "measure": "Track qualified collection visits and demonstration registrations by source. Targets and baseline still need agreement.",
+    "timezone": "Europe/London",
+    "start": "2027-03-08",
+    "end": "2027-03-19",
+    "accent": "#527365",
+    "note": "Fictional campaign for demonstration. All copy, audiences, owners and review decisions are examples. Concept previews are not finished campaign artwork."
+  },
+  "audiences": [
+    {
+      "id": "new",
+      "name": "The curious newcomer",
+      "need": "Wants a workspace that feels useful and considered, without a complicated buying decision.",
+      "include": "New visitors or opted-in prospects interested in workspace products. Actual system rules still need configuring.",
+      "exclude": "Existing purchasers of this collection, ineligible contacts and people who opt out.",
+      "message": "Start with the part of your working day you want to improve.",
+      "action": "Explore the collection."
+    },
+    {
+      "id": "customers",
+      "name": "The returning customer",
+      "need": "Already knows the studio and wants to understand what is new and whether it fits their existing setup.",
+      "include": "Existing customers with the appropriate communication eligibility.",
+      "exclude": "People who already bought the collection or opted out.",
+      "message": "A thoughtful addition to the setup you already know.",
+      "action": "See what is new."
+    },
+    {
+      "id": "community",
+      "name": "The practical learner",
+      "need": "Prefers to see the product in use and ask questions before choosing.",
+      "include": "People who requested product education or registered interest in demonstrations.",
+      "exclude": "People already registered for this demonstration, unless the message is an attendance update.",
+      "message": "See the details. Ask the questions. Decide in your own time.",
+      "action": "Register for the demonstration."
+    }
+  ],
+  "phases": [
+    {
+      "id": "introduce",
+      "name": "Introduce the idea",
+      "date": "2027-03-08",
+      "summary": "Make the everyday need recognisable."
+    },
+    {
+      "id": "launch",
+      "name": "Open the collection",
+      "date": "2027-03-10",
+      "summary": "Explain what is new and where to explore."
+    },
+    {
+      "id": "demonstrate",
+      "name": "Show the details",
+      "date": "2027-03-15",
+      "summary": "Answer practical questions with product evidence."
+    },
+    {
+      "id": "learn",
+      "name": "Invite & learn",
+      "date": "2027-03-19",
+      "summary": "Invite a demonstration and review early response."
+    }
+  ],
+  "assets": [
+    {
+      "id": "social-intro",
+      "title": "A little more room to think",
+      "kind": "social",
+      "channel": "Organic social",
+      "audience": "new",
+      "phase": "introduce",
+      "date": "2027-03-08",
+      "headline": "Make space for the everyday.",
+      "body": "A new collection for the corners where work happens. Meet the ideas behind it before exploring the details.",
+      "cta": "Meet the collection",
+      "owner": "Content lead",
+      "status": "in-review",
+      "version": "v01",
+      "format": "4:5 feed concept",
+      "trigger": "",
+      "exit": "",
+      "notes": "",
+      "evidence": [
+        "Fictional demonstration copy. Replace with verified product facts and permitted sources."
+      ],
+      "dependencies": [
+        "Confirm destination and final artwork."
+      ],
+      "url": "https://example.com/collection"
+    },
+    {
+      "id": "email-new-1",
+      "title": "Introduce the collection",
+      "kind": "email",
+      "channel": "Email",
+      "audience": "new",
+      "phase": "launch",
+      "date": "2027-03-10",
+      "headline": "A calmer place to begin.",
+      "body": "The new collection brings together simple pieces for an everyday workspace. Explore the details and choose what belongs in yours.",
+      "cta": "Explore the collection",
+      "owner": "Lifecycle lead",
+      "status": "draft",
+      "version": "v01",
+      "format": "Responsive email draft",
+      "trigger": "Eligible prospect at campaign launch.",
+      "exit": "Stop acquisition messages after purchase or opt-out.",
+      "notes": "",
+      "evidence": [
+        "Fictional demonstration copy. Replace with verified product facts and permitted sources."
+      ],
+      "dependencies": [
+        "Confirm destination and final artwork."
+      ],
+      "url": "https://example.com/collection"
+    },
+    {
+      "id": "email-customer-1",
+      "title": "What is new for your setup",
+      "kind": "email",
+      "channel": "Email",
+      "audience": "customers",
+      "phase": "launch",
+      "date": "2027-03-10",
+      "headline": "Something new. Still considered.",
+      "body": "You already know the studio. Here is a closer look at the latest collection and how the pieces can sit alongside your existing setup.",
+      "cta": "See what is new",
+      "owner": "Lifecycle lead",
+      "status": "draft",
+      "version": "v01",
+      "format": "Responsive email draft",
+      "trigger": "Eligible existing customer at launch.",
+      "exit": "Stop collection promotion after purchase or opt-out.",
+      "notes": "",
+      "evidence": [
+        "Fictional demonstration copy. Replace with verified product facts and permitted sources."
+      ],
+      "dependencies": [
+        "Confirm destination and final artwork."
+      ],
+      "url": "https://example.com/collection"
+    },
+    {
+      "id": "web-collection",
+      "title": "The collection landing page",
+      "kind": "web",
+      "channel": "Website",
+      "audience": "new",
+      "phase": "launch",
+      "date": "2027-03-10",
+      "headline": "Considered details. Everyday use.",
+      "body": "Start with the product, explain the material and dimensions, and show how it fits an actual workspace. Leave room for practical questions.",
+      "cta": "Explore the pieces",
+      "owner": "Web lead",
+      "status": "blocked",
+      "version": "v01",
+      "format": "Responsive page concept",
+      "trigger": "",
+      "exit": "",
+      "notes": "Needs actual product specifications, reviewed prices if shown, accessible images and a working destination.",
+      "evidence": [
+        "Fictional demonstration copy. Replace with verified product facts and permitted sources."
+      ],
+      "dependencies": [
+        "Confirm destination and final artwork."
+      ],
+      "url": "https://example.com/collection"
+    },
+    {
+      "id": "paid-problem",
+      "title": "Test: the everyday workspace",
+      "kind": "paid",
+      "channel": "Paid social",
+      "audience": "new",
+      "phase": "launch",
+      "date": "2027-03-12",
+      "headline": "Your working corner, reconsidered.",
+      "body": "Show a recognisable workspace situation, then introduce the collection as an option to explore.",
+      "cta": "Take a closer look",
+      "owner": "Paid lead",
+      "status": "draft",
+      "version": "v01",
+      "format": "Feed creative concept",
+      "trigger": "",
+      "exit": "",
+      "notes": "Hypothesis: a recognisable everyday situation earns more qualified visits than a product-first introduction. No winner or result is claimed.",
+      "evidence": [
+        "Fictional demonstration copy. Replace with verified product facts and permitted sources."
+      ],
+      "dependencies": [
+        "Confirm destination and final artwork."
+      ],
+      "url": "https://example.com/collection"
+    },
+    {
+      "id": "paid-detail",
+      "title": "Test: details worth noticing",
+      "kind": "paid",
+      "channel": "Paid social",
+      "audience": "new",
+      "phase": "launch",
+      "date": "2027-03-12",
+      "headline": "Small details. A considered whole.",
+      "body": "Lead with a close-up of one real product detail and explain what it is. Keep the destination and audience comparable to the paired concept.",
+      "cta": "Explore the details",
+      "owner": "Paid lead",
+      "status": "draft",
+      "version": "v01",
+      "format": "Feed creative concept",
+      "trigger": "",
+      "exit": "",
+      "notes": "Paired concept with paid-problem. Agree allocation, outcome and observation window before running any comparison.",
+      "evidence": [
+        "Fictional demonstration copy. Replace with verified product facts and permitted sources."
+      ],
+      "dependencies": [
+        "Confirm destination and final artwork."
+      ],
+      "url": "https://example.com/collection"
+    },
+    {
+      "id": "social-demo",
+      "title": "Show it in a real workspace",
+      "kind": "social",
+      "channel": "Organic social",
+      "audience": "community",
+      "phase": "demonstrate",
+      "date": "2027-03-15",
+      "headline": "See how it fits.",
+      "body": "A simple walkthrough, using real product footage, dimensions and an honest sense of scale.",
+      "cta": "Watch the walkthrough",
+      "owner": "Content lead",
+      "status": "draft",
+      "version": "v01",
+      "format": "4:5 feed concept",
+      "trigger": "",
+      "exit": "",
+      "notes": "",
+      "evidence": [
+        "Fictional demonstration copy. Replace with verified product facts and permitted sources."
+      ],
+      "dependencies": [
+        "Confirm destination and final artwork."
+      ],
+      "url": "https://example.com/collection"
+    },
+    {
+      "id": "email-new-2",
+      "title": "Answer the practical questions",
+      "kind": "email",
+      "channel": "Email",
+      "audience": "new",
+      "phase": "demonstrate",
+      "date": "2027-03-15",
+      "headline": "A closer look before you choose.",
+      "body": "What does it measure? What is it made from? What comes in the box? Bring the practical answers together so the next step is easier to judge.",
+      "cta": "Read the product details",
+      "owner": "Lifecycle lead",
+      "status": "draft",
+      "version": "v01",
+      "format": "Responsive email draft",
+      "trigger": "Received the first message; remains eligible and has not purchased.",
+      "exit": "Stop after purchase or opt-out.",
+      "notes": "",
+      "evidence": [
+        "Fictional demonstration copy. Replace with verified product facts and permitted sources."
+      ],
+      "dependencies": [
+        "Confirm destination and final artwork."
+      ],
+      "url": "https://example.com/collection"
+    },
+    {
+      "id": "email-customer-2",
+      "title": "A closer look at the addition",
+      "kind": "email",
+      "channel": "Email",
+      "audience": "customers",
+      "phase": "demonstrate",
+      "date": "2027-03-17",
+      "headline": "Built around your existing space.",
+      "body": "Show verified compatibility and dimensions for the new pieces. Help customers decide whether an addition suits their own setup.",
+      "cta": "Compare the details",
+      "owner": "Lifecycle lead",
+      "status": "draft",
+      "version": "v01",
+      "format": "Responsive email draft",
+      "trigger": "Received the customer introduction; remains eligible and has not purchased.",
+      "exit": "Stop after purchase or opt-out.",
+      "notes": "",
+      "evidence": [
+        "Fictional demonstration copy. Replace with verified product facts and permitted sources."
+      ],
+      "dependencies": [
+        "Confirm destination and final artwork."
+      ],
+      "url": "https://example.com/collection"
+    },
+    {
+      "id": "social-questions",
+      "title": "Questions from the community",
+      "kind": "social",
+      "channel": "Organic social",
+      "audience": "community",
+      "phase": "demonstrate",
+      "date": "2027-03-17",
+      "headline": "Good questions deserve clear answers.",
+      "body": "Invite practical questions about the collection. Use permissioned customer questions or clearly marked editorial examples.",
+      "cta": "Ask a question",
+      "owner": "Community lead",
+      "status": "in-review",
+      "version": "v01",
+      "format": "4:5 feed concept",
+      "trigger": "",
+      "exit": "",
+      "notes": "",
+      "evidence": [
+        "Fictional demonstration copy. Replace with verified product facts and permitted sources."
+      ],
+      "dependencies": [
+        "Confirm destination and final artwork."
+      ],
+      "url": "https://example.com/collection"
+    },
+    {
+      "id": "email-new-3",
+      "title": "Invitation to a product demonstration",
+      "kind": "email",
+      "channel": "Email",
+      "audience": "new",
+      "phase": "learn",
+      "date": "2027-03-19",
+      "headline": "See it. Ask us. Make up your own mind.",
+      "body": "Join a product demonstration to see the collection in use. Share the confirmed date, access arrangements and what attendees can expect.",
+      "cta": "Register interest",
+      "owner": "Lifecycle lead",
+      "status": "blocked",
+      "version": "v01",
+      "format": "Responsive email draft",
+      "trigger": "Eligible engaged prospect who has not purchased or registered.",
+      "exit": "Stop this invitation after registration, purchase or opt-out.",
+      "notes": "Demonstration date and registration page are not yet confirmed. Do not use false urgency.",
+      "evidence": [
+        "Fictional demonstration copy. Replace with verified product facts and permitted sources."
+      ],
+      "dependencies": [
+        "Confirm destination and final artwork."
+      ],
+      "url": "https://example.com/collection"
+    },
+    {
+      "id": "web-demo",
+      "title": "Demonstration registration page",
+      "kind": "web",
+      "channel": "Website",
+      "audience": "community",
+      "phase": "learn",
+      "date": "2027-03-19",
+      "headline": "Bring your questions.",
+      "body": "Explain the demonstration, the confirmed logistics and what happens after registration. Collect only the details needed for the event.",
+      "cta": "Register interest",
+      "owner": "Web lead",
+      "status": "blocked",
+      "version": "v01",
+      "format": "Responsive page concept",
+      "trigger": "",
+      "exit": "",
+      "notes": "",
+      "evidence": [
+        "Fictional demonstration copy. Replace with verified product facts and permitted sources."
+      ],
+      "dependencies": [
+        "Confirm destination and final artwork."
+      ],
+      "url": "https://example.com/collection"
+    }
+  ],
+  "journeys": [
+    {
+      "audience": "new",
+      "steps": [
+        "email-new-1",
+        "email-new-2",
+        "email-new-3"
+      ]
+    },
+    {
+      "audience": "customers",
+      "steps": [
+        "email-customer-1",
+        "email-customer-2"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "facts",
+      "title": "Product facts and availability",
+      "owner": "Product lead",
+      "status": "done",
+      "detail": "Example review completed for the fictional concept. A real campaign needs current product facts, availability and permitted imagery."
+    },
+    {
+      "id": "destination",
+      "title": "Destination pages and tracking",
+      "owner": "Web lead",
+      "status": "blocked",
+      "detail": "Replace the example.com destinations with reviewed pages. Agree measurement definitions before adding tracking."
+    },
+    {
+      "id": "audiences",
+      "title": "Audience entry and exit rules",
+      "owner": "Lifecycle lead",
+      "status": "open",
+      "detail": "Map the plain-language audience rules to available fields and confirm appropriate communication eligibility."
+    },
+    {
+      "id": "creative",
+      "title": "Final creative exports",
+      "owner": "Design lead",
+      "status": "open",
+      "detail": "Concept previews show proposed hierarchy only. Add approved artwork, channel-specific exports and rights-cleared product images."
+    },
+    {
+      "id": "review",
+      "title": "Copy and claims review",
+      "owner": "Campaign lead",
+      "status": "open",
+      "detail": "Check each message against evidence. No claim of productivity, health benefit or business performance has been established."
+    },
+    {
+      "id": "schedule",
+      "title": "Schedule and owner handoff",
+      "owner": "Campaign lead",
+      "status": "blocked",
+      "detail": "All dates remain proposed. Confirm ownership and scheduling in the actual tools after review."
+    }
+  ]
+}
