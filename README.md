@@ -18,7 +18,15 @@ Use it for product launches, events, education, services, B2B campaigns, fundrai
 
 ## Use with Codex
 
-Place this repository folder at `.agents/skills/campaign-production-kit/` in your project, with `SKILL.md` directly inside it. Then ask:
+Place this repository folder at `.agents/skills/campaign-production-kit/` in your project, with `SKILL.md` directly inside it. To get started, ask:
+
+> Use $campaign-production-kit and walk me through getting started.
+
+The first-use welcome explains the outputs and offers three routes: **show me the demo**, **build my campaign**, or **continue an existing plan**. For a new campaign, it asks about your objective and audience, timing and channels, and existing materials, then fills any important gaps as you work. You can skip the introduction or supply a complete brief immediately. Returning work does not repeat the welcome.
+
+This conversation starts when you use the skill, not automatically when you download or install the repository. See the [welcome and onboarding flow](references/onboarding.md).
+
+If you already have a brief, ask:
 
 > Use $campaign-production-kit to turn this brief and these assets into a campaign plan and review canvas. Keep confirmed facts separate from proposals, show missing inputs, and use my brand settings.
 
@@ -67,6 +75,10 @@ python3 -m unittest discover -s tests -v
 ```
 
 Tests cover complete builds, data round-trips, CSV formula handling, missing references, invalid dates, approval metadata, safe links, path traversal, symlinks and protection of existing outputs. See [TESTING.md](TESTING.md) for the recorded checks and remaining limitations.
+
+## Creator
+
+Created by **Dr Alfie Gordon**. If you find the kit useful, [connect with Alfie on LinkedIn](https://www.linkedin.com/in/alfiegordon/). Connecting is optional; the kit has no sign-up or usage reporting to its creator.
 
 ## Licence
 

@@ -7,6 +7,12 @@ description: Turn a campaign brief and supplied assets into a coordinated produc
 
 Build a coherent campaign and make it easy for a team to inspect, revise and hand over. The main output is a visual production canvas backed by an editable campaign file. It is a planning and review workspace; it does not send messages, schedule campaigns or publish customer data.
 
+## Welcome and first use
+
+For a first-use or getting-started request, read [onboarding](references/onboarding.md). Give the short welcome, include its optional creator connection line, and offer a demo, a new campaign or an existing plan. Guide the user through only the questions needed for their chosen route. Explain the outputs in ordinary language before asking for inputs.
+
+Use the current conversation and supplied files to recognise returning work. Do not repeat onboarding or the creator link during routine edits, and do not make a complete brief wait for a setup questionnaire. Respect requests to skip the introduction. This is a conversational first-use flow, not an install-time script or account registration.
+
 ## Establish the campaign
 
 Reuse the brief and decisions already supplied. Resolve only consequential gaps: objective, audience, desired action, product facts, dates and timezone, channels, ownership and approval requirements. A campaign need not have a discount, urgency, ecommerce checkout or consumer audience. Adapt to launches, events, services, charities, B2B and ongoing education.
