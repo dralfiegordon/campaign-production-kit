@@ -87,4 +87,4 @@ Created by **Dr Alfie Gordon**. If you find the kit useful, [connect with Alfie 
 
 ## Licence
 
-Original code, instructions and fictional examples are provided under [MIT](LICENSE). User-supplied imagery, brands, fonts and source materials retain their own rights. No third-party fonts or JavaScript libraries are bundled.
+Original code, instructions and fictional examples are provided under [MIT](LICENSE). User-supplied imagery, brands, fonts and source materials retain their own rights. The campaign canvas uses system fonts and no third-party JavaScript libraries. The promotional SVG embeds Geist under the [SIL Open Font License](assets/promo/OFL.txt).
