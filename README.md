@@ -1,11 +1,10 @@
 # Campaign Production Kit
 
-![ Campaign Production Kit — Dr Alfie Gordon](assets/promo/cover.jpg)
-
 **A campaign brief becomes a coordinated plan—and a canvas people can actually review.**
 
 A reusable agent skill with an offline visual workspace. Bring together your audiences, messages, calendar, email journeys, creative assets and launch checks in one place.
 
+![Fictional campaign canvas](examples/canvas-preview.png)
 
 **See the workflow in practice:** [How I use it for a Black Friday campaign](examples/black-friday-workflow.md)—a one-page walkthrough of planning the campaign, making assets, and asking ChatGPT to keep the same HTML canvas up to date as the work develops.
 
@@ -40,8 +39,6 @@ Or:
 The agent workflow is in [SKILL.md](SKILL.md). It can prepare copy and organise supplied assets; final channel production still needs the appropriate source files, tools and review.
 
 ## Try the example
-
-![Fictional campaign canvas](examples/canvas-preview.png)
 
 Python 3.9+; no framework, API key or account is required. The builder uses the Python standard library and a system timezone database. If your system lacks timezone data, install `tzdata`.
 
@@ -87,4 +84,4 @@ Created by **Dr Alfie Gordon**. If you find the kit useful, [connect with Alfie 
 
 ## Licence
 
-Original code, instructions and fictional examples are provided under [MIT](LICENSE). User-supplied imagery, brands, fonts and source materials retain their own rights. The campaign canvas uses system fonts and no third-party JavaScript libraries. The promotional SVG embeds Geist under the [SIL Open Font License](assets/promo/OFL.txt).
+Original code, instructions and fictional examples are provided under [MIT](LICENSE). User-supplied imagery, brands, fonts and source materials retain their own rights. No third-party fonts or JavaScript libraries are bundled.
